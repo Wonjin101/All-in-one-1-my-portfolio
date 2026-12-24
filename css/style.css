@@ -119,6 +119,11 @@ h1 {
   cursor: pointer;
 }
 
+.nav-link {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
 /* 6. Skills */
 .skills-list {
   list-style: none;
